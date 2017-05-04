@@ -1,3 +1,3 @@
-Welcome to the Animal Science wiki!
+Welcome to the Animal Science for all!
 
 by Dr. Youngjun Na
